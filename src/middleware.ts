@@ -33,7 +33,7 @@ declare global {
   }
 }
 
-export const envelopeMiddleware = (
+export const envelope = (
   _req: Request,
   res: Response,
   next: NextFunction,
